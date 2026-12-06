@@ -31,6 +31,9 @@ export default function PrivacyPage() {
           광고 설정(google.com/settings/ads)에서 맞춤형 광고를 해제할 수
           있습니다.
         </p>
+        <p>
+          생활반장이 만든 다른 서비스(폰반장) 소개 카드를 한 번 보여 준 뒤 30일 동안 다시 띄우지 않으려고, 이 브라우저에 lb_ponbid라는 쿠키를 저장합니다. 이 쿠키에는 카드를 보여 주었다는 표시만 들어 있고 개인을 알아볼 수 있는 정보는 없으며, lifebanjang.com과 그 하위 사이트에서만 읽히고 30일 뒤 지워집니다.
+        </p>
       </section>
 
       <section>
