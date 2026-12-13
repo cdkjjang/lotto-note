@@ -18,6 +18,8 @@
 //   기록: E:\클로드\검색개선-기록.md
 export const GOOGLE_INDEXED_GUIDES: ReadonlySet<string> = new Set([
   "tax",
+  // 2026-12 게이트 통과분 — 2주 뒤 서치콘솔 확인
+  "winning-store",
 ]);
 
 /** 가이드 상세의 robots 메타. 루트 layout의 max-image-preview를 함께 유지한다. */
