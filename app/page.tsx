@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import AdSlot from "@/components/AdSlot";
 import HomeNotes from "@/components/HomeNotes";
-import Link from "next/link";
+import Link from "@/components/AppLink";
 import { LottoBalls } from "@/components/LottoBall";
 import { latestDraw, recentDraws, TOTAL_ROUNDS } from "@/lib/draws";
 import { guides } from "@/lib/guides";

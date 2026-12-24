@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/AppLink";
 import { LottoBalls } from "@/components/LottoBall";
 import RoundJump from "@/components/RoundJump";
 import {
